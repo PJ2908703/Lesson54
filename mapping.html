@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <Style>
+        body{
+            color: beige;
+            background-color: blue;
+        }
+    </Style>
+</head>
+<body>
+    <h3>आज हम सबसे आसान तरीके से प्रत्येक तत्व को 67 से गुणा करने वाले हैं</h3>
+    <p id="उत्पाद_मूल्य"></p>
+    <script>
+        var numbers = [ 67, 22, 14, 69];
+        function myFunction(num) {
+            return num * 67;
+        }
+        var नयाarray = numbers.map(myFunction);
+        document.getElementById("उत्पाद_मूल्य").innerHTML = नयाarray
+    </script>
+</body>
+</html>

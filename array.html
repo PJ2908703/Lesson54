@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <Style>
+        body{
+            color: beige;
+            background-color: blue;
+        }
+    </Style>
+</head>
+<body>
+    <h3>Teaching Maths Ascending & Descending Order For Free (गणित सिखाना: आरोही और अवरोही क्रम मुफ्त में) </h3>
+    <p>IDK how will I feed my family (मुझे नहीं पता कि मैं अपने परिवार को कैसे खिलाऊँगा) 😭:( 😭 :-(</p>
+    <button onclick ="ascending()">Ascending Order</button>
+    <button onclick ="descending()">Descending Order</button>
+    <p id="IDKtheRESULT"></p>
+    <script>
+        var points=[230, 29, 67, 22, 1000, 86349, 107, 567]
+        document.getElementById("IDKtheRESULT").innerHTML = points;
+        function ascending(){
+            points.sort(function(a,b){return a-b}) 
+        document.getElementById("IDKtheRESULT").innerHTML = points;
+        }
+        function descending(){
+            points.sort(function(a,b){return b-a}) 
+        document.getElementById("IDKtheRESULT").innerHTML = points;
+        }
+    </script>
+</body>
+</html>
